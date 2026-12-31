@@ -57,7 +57,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add github-metrics-light.svg github-metrics-dark.svg devops-toolbox-light.svg devops-toolbox-dark.svg
+          echo "--- workspace root ---"
+          ls -la
+          echo "--- svg files ---"
+          find . -name '*.svg' -not -path './.git/*'
+          git status --short
+          git add -A
           if git diff --staged --quiet; then
             echo "Cards unchanged"
           else
