@@ -25,18 +25,6 @@ One small Python service, deployed two ways: to a kind cluster, and to an EC2 in
 
 - [k8s-ec2-deploy-lab](https://github.com/EyadAbouzaid/k8s-ec2-deploy-lab)
 
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg?v=2">
-  <img alt="Contributions in the last year, updated daily" src="github-metrics-light.svg?v=2">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="devops-toolbox-dark.svg?v=2">
-  <img alt="DevOps toolbox: Terraform, AWS VPC EKS ECR and IAM, Kubernetes, Docker, Jenkins, Ansible, GitHub Actions, Linux, Bash and Python" src="devops-toolbox-light.svg?v=2">
-</picture>
-
 ## Elsewhere
 
 - Portfolio: [eyadabouzaid.github.io/portfolio](https://eyadabouzaid.github.io/portfolio/)
