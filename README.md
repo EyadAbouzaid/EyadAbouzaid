@@ -4,7 +4,11 @@
 
 I build AWS infrastructure with Terraform and run containerized workloads on Kubernetes. I hold the AWS Certified Cloud Practitioner and I'm working toward the Solutions Architect Associate.
 
-`Terraform` `AWS (VPC, EKS, ECR, IAM/IRSA, EBS)` `Docker` `Kubernetes` `Jenkins` `Ansible` `Linux`
+## What I work on
+
+- Infrastructure: AWS through Terraform: VPC, EKS, ECR, IAM roles and IRSA
+- Containers: Kubernetes Deployments, Services, probes and PVCs, with Docker images
+- Delivery: GitHub Actions and Jenkins pipelines, checks running on every push
 
 ## PayOps, team final project (DEPI)
 
@@ -20,6 +24,18 @@ No NAT gateway by design: nodes run in public subnets to keep the monthly cost d
 One small Python service, deployed two ways: to a kind cluster, and to an EC2 instance that Terraform provisions entirely through `user_data`. CI validates both halves offline, so the repo can be checked without a cloud account.
 
 - [k8s-ec2-deploy-lab](https://github.com/EyadAbouzaid/k8s-ec2-deploy-lab)
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-metrics-dark.svg">
+  <img alt="Header and the commit calendar, updated daily" src="github-metrics-light.svg">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="devops-toolbox-dark.svg">
+  <img alt="DevOps toolbox: Terraform, AWS VPC EKS ECR and IAM, Kubernetes, Docker, Jenkins, Ansible, GitHub Actions, Linux, Bash and Python" src="devops-toolbox-light.svg">
+</picture>
 
 ## Elsewhere
 
