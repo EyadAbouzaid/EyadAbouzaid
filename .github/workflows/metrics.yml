@@ -30,8 +30,11 @@ jobs:
           config_timezone: Africa/Cairo
           config_output: svg
           config_display: column
-          plugin_calendar: yes
-          plugin_calendar_limit: 1
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
+          plugin_languages_other: no
+          plugin_languages_details: percentage
 
       - name: Render the dark card
         uses: lowlighter/metrics@latest
@@ -46,9 +49,12 @@ jobs:
           config_display: column
           extras_css: |
             svg { color: #8b949e; }
-            .day[fill="#ebedf0"] { fill: #21262d; }
-          plugin_calendar: yes
-          plugin_calendar_limit: 1
+            .field { color: #c9d1d9; }
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_limit: 6
+          plugin_languages_other: no
+          plugin_languages_details: percentage
 
       - name: Render the toolbox card
         run: python3 .github/metrics/render_toolbox.py
@@ -57,8 +63,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          echo "--- workspace root ---"
-          ls -la
           echo "--- svg files ---"
           find . -name '*.svg' -not -path './.git/*'
           git status --short
