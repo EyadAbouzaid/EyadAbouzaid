@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="143" viewBox="0 0 480 143" role="img" aria-label="DevOps toolbox">
+  <title>DevOps toolbox</title>
+  <text x="12" y="25" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="16" font-weight="600" fill="#0366d6">DevOps toolbox</text>
+  <rect x="12" y="37" width="86" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="25.5" cy="50.0" r="3.5" fill="#7B42BC"/>
+  <text x="34" y="54.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Terraform</text>
+  <rect x="106" y="37" width="192" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="119.5" cy="50.0" r="3.5" fill="#FF9900"/>
+  <text x="128" y="54.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">AWS (VPC, EKS, ECR, IAM)</text>
+  <rect x="306" y="37" width="95" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="319.5" cy="50.0" r="3.5" fill="#326CE5"/>
+  <text x="328" y="54.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Kubernetes</text>
+  <rect x="12" y="71" width="71" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="25.5" cy="84.0" r="3.5" fill="#2496ED"/>
+  <text x="34" y="88.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Docker</text>
+  <rect x="91" y="71" width="78" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="104.5" cy="84.0" r="3.5" fill="#D24939"/>
+  <text x="113" y="88.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Jenkins</text>
+  <rect x="177" y="71" width="75" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="190.5" cy="84.0" r="3.5" fill="#EE0000"/>
+  <text x="199" y="88.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Ansible</text>
+  <rect x="260" y="71" width="116" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="273.5" cy="84.0" r="3.5" fill="#2088FF"/>
+  <text x="282" y="88.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">GitHub Actions</text>
+  <rect x="384" y="71" width="64" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="397.5" cy="84.0" r="3.5" fill="#FCC624"/>
+  <text x="406" y="88.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Linux</text>
+  <rect x="12" y="105" width="60" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="25.5" cy="118.0" r="3.5" fill="#4EAA25"/>
+  <text x="34" y="122.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Bash</text>
+  <rect x="80" y="105" width="71" height="26" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <circle cx="93.5" cy="118.0" r="3.5" fill="#3776AB"/>
+  <text x="102" y="122.0" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#c9d1d9">Python</text>
+</svg>
