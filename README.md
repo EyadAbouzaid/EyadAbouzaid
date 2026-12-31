@@ -39,6 +39,7 @@ One small Python service, deployed two ways: to a kind cluster, and to an EC2 in
 
 ## Elsewhere
 
+- Portfolio: [eyadabouzaid.github.io/portfolio](https://eyadabouzaid.github.io/portfolio/)
 - LinkedIn: [in/eyad-abouzaid](https://www.linkedin.com/in/eyad-abouzaid/)
 - Email: eyadabouzaid.tq@gmail.com
 
