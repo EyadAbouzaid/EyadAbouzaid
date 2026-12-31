@@ -152,10 +152,14 @@ def render(theme: str, days: dict) -> str:
 
     # month labels above the week whose midweek day opens a new month
     previous = None
+    previous_week = -99
     for i in range(weeks):
         midweek = start + timedelta(days=7 * i + 3)
-        if midweek.month != previous:
+        if i == 0:
+            continue  # the window opens mid-month; start labelling from week 1
+        if midweek.month != previous and i - previous_week >= 3:
             previous = midweek.month
+            previous_week = i
             lx = x0 + i * (CELL + GAP)
             out.append(
                 f'  <text x="{lx}" y="{grid_y + 12}" font-family="{FONT}" '
