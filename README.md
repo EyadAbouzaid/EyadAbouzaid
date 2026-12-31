@@ -23,7 +23,7 @@ No NAT gateway by design: nodes run in public subnets to keep the monthly cost d
 
 One small Python service, deployed two ways: to a kind cluster, and to an EC2 instance that Terraform provisions entirely through `user_data`. CI validates both halves offline, so the repo can be checked without a cloud account.
 
-- [k8s-ec2-deploy-lab](https://github.com/EyadAbouzaid/k8s-ec2-deploy-lab)
+- [container-to-cloud](https://github.com/EyadAbouzaid/container-to-cloud)
 
 ## Elsewhere
 
