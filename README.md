@@ -15,7 +15,15 @@ No NAT gateway by design: nodes run in public subnets to keep the monthly cost d
 - [The Terraform behind it](https://github.com/EyadAbouzaid/PayOps---Q1/tree/main/terraform)
 - [Build notes: the decisions, the costs, and what I'd change](https://github.com/EyadAbouzaid/PayOps---Q1/blob/main/terraform/docs/cloud-iac-notes.pdf)
 
+## Deploy lab
+
+One small Python service, deployed two ways: to a kind cluster, and to an EC2 instance that Terraform provisions entirely through `user_data`. CI validates both halves offline, so the repo can be checked without a cloud account.
+
+- [k8s-ec2-deploy-lab](https://github.com/EyadAbouzaid/k8s-ec2-deploy-lab)
+
 ## Elsewhere
 
 - LinkedIn: [in/eyad-abouzaid](https://www.linkedin.com/in/eyad-abouzaid/)
 - Email: eyadabouzaid.tq@gmail.com
+
+Open to a DevOps or cloud internship.
