@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="630" height="165" viewBox="0 0 630 165" role="img" aria-label="Contributions">
   <title>Contributions</title>
   <text x="12" y="25" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="16" font-weight="600" fill="#0366d6">Contributions</text>
-  <text x="12" y="43" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#57606a">45 contributions in the last year · longest streak 3 days</text>
+  <text x="12" y="43" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="12" fill="#57606a">47 public contributions in the last 12 months · longest streak 3 days</text>
   <text x="49" y="69" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="10" fill="#57606a">Jan</text>
   <text x="93" y="69" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="10" fill="#57606a">Feb</text>
   <text x="137" y="69" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji" font-size="10" fill="#57606a">Mar</text>
@@ -385,7 +385,7 @@
   <rect x="610" y="86" width="8" height="8" rx="2" fill="#ebedf0"><title>No contributions on December 28</title></rect>
   <rect x="610" y="97" width="8" height="8" rx="2" fill="#40c463"><title>5 contributions on December 29</title></rect>
   <rect x="610" y="108" width="8" height="8" rx="2" fill="#9be9a8"><title>1 contribution on December 30</title></rect>
-  <rect x="610" y="119" width="8" height="8" rx="2" fill="#40c463"><title>4 contributions on December 31</title></rect>
+  <rect x="610" y="119" width="8" height="8" rx="2" fill="#40c463"><title>6 contributions on December 31</title></rect>
   <rect x="610" y="130" width="8" height="8" rx="2" fill="#ebedf0"></rect>
   <rect x="610" y="141" width="8" height="8" rx="2" fill="#ebedf0"></rect>
 </svg>
