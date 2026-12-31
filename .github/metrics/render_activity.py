@@ -139,7 +139,9 @@ def render(theme: str, days: dict) -> str:
         f'  <text x="{PAD}" y="{heading_y}" font-family="{FONT}" font-size="16" '
         f'font-weight="600" fill="{t["heading"]}">{esc(HEADING)}</text>'
     )
-    summary = f"{total} contributions in the last year"
+    # Counted from the public calendar, which is what a visitor sees; the
+    # owner's own view also counts private work, so the label says public.
+    summary = f"{total} public contributions in the last 12 months"
     if best:
         summary += f" · longest streak {best} days"
     out.append(
